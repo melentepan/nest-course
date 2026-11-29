@@ -27,8 +27,9 @@ import {
   ApiUnauthorizedResponse,
 } from '@nestjs/swagger';
 
+import { AuthGuard } from '@app/common';
+
 import { AdminGuard } from '../../auth/guards/admin.guard';
-import { AuthGuard } from '../../auth/guards/auth.guard';
 import { CurrentUser } from '../../common/decorators/currentUser.decorator';
 import { ParseIdPipe } from '../../common/pipes/parseId.pipe';
 import { BalanceService } from './balance.service';

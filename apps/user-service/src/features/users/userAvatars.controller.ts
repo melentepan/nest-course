@@ -30,7 +30,8 @@ import {
   ApiUnauthorizedResponse,
 } from '@nestjs/swagger';
 
-import { AuthGuard } from '../../auth/guards/auth.guard';
+import { AuthGuard } from '@app/common';
+
 import { CurrentUser } from '../../common/decorators/currentUser.decorator';
 import type { UserAvatar } from './entities/userAvatar.entity';
 import type { UploadAvatarResult } from './interfaces/uploadAvatarResult.interface';

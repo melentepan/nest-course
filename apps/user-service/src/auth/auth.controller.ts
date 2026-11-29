@@ -16,6 +16,8 @@ import {
   ApiUnauthorizedResponse,
 } from '@nestjs/swagger';
 
+import { AuthGuard } from '@app/common';
+
 import { CurrentUser } from '../common/decorators/currentUser.decorator';
 import { UsersService } from '../features/users/users.service';
 import { AuthService } from './auth.service';
@@ -25,7 +27,6 @@ import { LogoutResponseDto } from './dto/logoutResponse.dto';
 import { RefreshTokenDto } from './dto/refreshToken.dto';
 import { RegisterDto } from './dto/register.dto';
 import { RegisterConflictResponseDto } from './dto/registerConflictResponse.dto';
-import { AuthGuard } from './guards/auth.guard';
 
 @ApiTags('Authentication')
 @Controller('auth')

@@ -7,7 +7,8 @@ import {
   ApiUnauthorizedResponse,
 } from '@nestjs/swagger';
 
-import { AuthGuard } from '../../auth/guards/auth.guard';
+import { AuthGuard } from '@app/common';
+
 import { CurrentUser } from '../../common/decorators/currentUser.decorator';
 import { UserResponseDto } from './dto/userResponse.dto';
 import { UsersService } from './users.service';

@@ -1,11 +1,12 @@
 import { Controller, HttpCode, Post, Req, UseGuards } from '@nestjs/common';
 
-import { NotificationAuthGuard } from './guards/notificationAuth.guard';
+import { AuthGuard } from '@app/common';
+
 import type { NotificationRequest } from './interfaces/notificationRequest.interface';
 import { NotificationService } from './notification.service';
 
 @Controller('notifications')
-@UseGuards(NotificationAuthGuard)
+@UseGuards(AuthGuard)
 export class NotificationController {
   constructor(private readonly service: NotificationService) {}
 

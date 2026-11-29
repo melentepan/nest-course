@@ -14,8 +14,9 @@ import {
   ApiUnauthorizedResponse,
 } from '@nestjs/swagger';
 
+import { AuthGuard } from '@app/common';
+
 import { AdminGuard } from '../../auth/guards/admin.guard';
-import { AuthGuard } from '../../auth/guards/auth.guard';
 import { AvatarCleanupService } from './avatarCleanup.service';
 import type { EnqueueCleanupResult } from './interfaces/enqueueCleanupResult.interface';
 

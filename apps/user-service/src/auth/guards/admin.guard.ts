@@ -6,8 +6,9 @@ import {
   NotFoundException,
 } from '@nestjs/common';
 
+import type { AuthenticatedRequest } from '@app/common';
+
 import { UserRole } from '../../common/enums/userRole.enum';
-import { AuthenticatedRequest } from '../../common/interfaces/jwt.interface';
 import { UsersService } from '../../features/users/users.service';
 
 @Injectable()
